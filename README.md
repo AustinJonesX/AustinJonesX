@@ -1,6 +1,6 @@
 ## Austin Jones
 
-Software engineer, B.S. Computer Science from Arizona State University (May 2026, summa cum laude). I build machine learning systems end to end — model, pipeline, API, deployment — and I like the part where something breaks and nobody knows why yet.
+Software engineer, B.S. Computer Science from Arizona State University (May 2026, summa cum laude). I build machine learning systems end to end — model, pipeline, API, deployment.
 
 Based in Tempe, AZ. Open to software engineering, ML/computer vision, backend, and platform roles across the Phoenix metro, the Pacific Northwest, the Bay Area, or remote.
 
